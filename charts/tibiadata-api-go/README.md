@@ -25,12 +25,12 @@ helm show values tibiadata/tibiadata-api-go
 
 ### image
 
-Specify the container image to use for the deployment. `image.tag` For example, the following sets the image to the `ghcr.io/tibiadata/tibiadata-api-go` repo and the `v4.1.2` tag. The container pulls the image if not already present:
+Specify the container image to use for the deployment. `image.tag` For example, the following sets the image to the `ghcr.io/tibiadata/tibiadata-api-go` repo and the `v5.1.0` tag. The container pulls the image if not already present:
 
 ```yaml
 image:
   repository: ghcr.io/tibiadata/tibiadata-api-go
-  tag: v4.1.2
+  tag: v5.1.0
   pullPolicy: IfNotPresent
 ```
 
